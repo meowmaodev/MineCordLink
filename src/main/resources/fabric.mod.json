@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "minecord",
+	"version": "${version}",
+	"name": "MineCordLink",
+	"description": "Links discord channel to mc server",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+
+	},
+	"license": "MIT",
+	"icon": "assets/minecord/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			{
+				"value": "mmdev.minecord.MineCordLink",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~26.1",
+		"java": ">=25",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*"
+	}
+}
